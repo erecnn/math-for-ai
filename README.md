@@ -1,57 +1,57 @@
 # math-for-ai
 
-Yapay zekânın matematiğini sıfırdan, kod yazarak öğrenme günlüğüm.
-Her konu, onu kullanan somut bir uygulamaya bağlı; her uygulama da matematiği doğrulayan testlerle kontrol ediliyor.
+A learning journal: studying the mathematics of AI from scratch by writing code.
+Every topic is tied to a concrete application, and every application is checked by tests that verify the math.
 
-**Hedef:** Sonunda sıfırdan küçük bir GPT yazmak ve içindeki her satırın matematiğini bilmek.
+**Goal:** Build a small GPT from scratch and understand the math behind every line of it.
 
-## İlerleme
+## Progress
 
-| Adım | Konu | Somut görev | Issue | Durum |
+| Step | Topic | Task | Issue | Status |
 |---|---|---|---|---|
-| 00 | Ortam | NumPy ile matris çarpımı vs. elle yazılmış döngü | [#1](https://github.com/erecnn/math-for-ai/issues/1) | ⏳ |
-| 01 | Lineer cebir | SVD ile fotoğraf sıkıştırma | [#2](https://github.com/erecnn/math-for-ai/issues/2) | ⏳ |
-| 01 | Lineer cebir | MNIST üzerinde PCA, 2B görselleştirme | [#3](https://github.com/erecnn/math-for-ai/issues/3) | ⏳ |
-| 02 | Çok değişkenli kalkülüs | Sıfırdan otomatik türev motoru (micrograd), PyTorch ile karşılaştırma | [#4](https://github.com/erecnn/math-for-ai/issues/4) | ⏳ |
-| 03 | Olasılık ve istatistik | Lojistik regresyonu MLE'den türetip kodlamak | [#5](https://github.com/erecnn/math-for-ai/issues/5) | ⏳ |
-| 03 | Olasılık ve istatistik | Temperature ile örnekleme | [#6](https://github.com/erecnn/math-for-ai/issues/6) | ⏳ |
-| 04 | Optimizasyon | Kendi SGD ve Adam'ım ile MNIST eğitimi | [#7](https://github.com/erecnn/math-for-ai/issues/7) | ⏳ |
-| 05 | Bilgi teorisi | Karakter düzeyinde dil modeli + perplexity | [#8](https://github.com/erecnn/math-for-ai/issues/8) | ⏳ |
-| 06 | Bitirme | Sıfırdan küçük bir GPT | [#9](https://github.com/erecnn/math-for-ai/issues/9) | ⏳ |
+| 00 | Setup | Matrix multiplication: hand-written loop vs. NumPy | [#1](https://github.com/erecnn/math-for-ai/issues/1) | ⏳ |
+| 01 | Linear algebra | Image compression with SVD | [#2](https://github.com/erecnn/math-for-ai/issues/2) | ⏳ |
+| 01 | Linear algebra | PCA on MNIST, 2D visualization | [#3](https://github.com/erecnn/math-for-ai/issues/3) | ⏳ |
+| 02 | Multivariable calculus | Autograd engine from scratch (micrograd), checked against PyTorch | [#4](https://github.com/erecnn/math-for-ai/issues/4) | ⏳ |
+| 03 | Probability and statistics | Logistic regression derived from MLE | [#5](https://github.com/erecnn/math-for-ai/issues/5) | ⏳ |
+| 03 | Probability and statistics | Softmax and sampling with temperature | [#6](https://github.com/erecnn/math-for-ai/issues/6) | ⏳ |
+| 04 | Optimization | My own SGD, momentum and Adam, trained on MNIST | [#7](https://github.com/erecnn/math-for-ai/issues/7) | ⏳ |
+| 05 | Information theory | Character-level language model and perplexity | [#8](https://github.com/erecnn/math-for-ai/issues/8) | ⏳ |
+| 06 | Capstone | A small GPT from scratch | [#9](https://github.com/erecnn/math-for-ai/issues/9) | ⏳ |
 
-Durum: ⏳ başlanmadı · 🚧 devam ediyor · ✅ tamamlandı
+Status: ⏳ not started · 🚧 in progress · ✅ done
 
-## Çalışma döngüsü
+## Workflow
 
-1. Her görev bir GitHub issue'su olarak açılır.
-2. Çözümü ben yazarım.
-3. Matematiği kontrol eden testler yazılır (ör. gradyanlarım PyTorch'unkilerle aynı mı?).
-4. Pull request açılır, incelenir, düzeltilir.
-5. Birleştirilir ve yukarıdaki tabloda ✅ olur.
+1. Each task is a GitHub issue.
+2. I write the solution.
+3. Tests that verify the math are added (e.g. do my gradients match PyTorch's?).
+4. A pull request is opened, reviewed and fixed.
+5. It gets merged and marked ✅ in the table above.
 
-## Bu depoda yapay zekâ kullanımı
+## Use of AI in this repo
 
-Çözümlerin tamamını ben yazıyorum. Claude (Anthropic) matematiği doğrulayan testleri yazıyor, kodumu inceliyor ve depo iskeletini/README güncellemelerini yapıyor. Commit'lerde Claude'un ortak yazar (`Co-Authored-By`) olarak göründüğü yerler onun yaptığı işlerdir; çözüm commit'leri bana aittir.
+I write all the solutions myself. Claude (Anthropic) writes the tests that verify the math, reviews my code, and handles the repo scaffolding and README updates. Commits where Claude appears as a co-author (`Co-Authored-By`) are its work; solution commits are mine.
 
-## Klasör yapısı
+## Repository layout
 
-Her adım klasöründe:
-- `notlar.md`: konunun kendi cümlelerimle özeti
-- `*.ipynb` / `*.py`: uygulamalar
-- `tests/`: matematiği doğrulayan testler
+Each step folder contains:
+- `notes.md`: a summary of the topic in my own words
+- `*.ipynb` / `*.py`: the implementations
+- `tests/`: tests that verify the math
 
-`data/` klasörü veri setleri içindir ve GitHub'a gönderilmez.
+The `data/` folder holds data sets and is not pushed to GitHub.
 
-## Kurulum
+## Setup
 
 ```bash
 pip install -r requirements.txt
 pytest
 ```
 
-## Kaynaklar
+## Resources
 
-- *Mathematics for Machine Learning*, Deisenroth, Faisal, Ong (ücretsiz)
+- *Mathematics for Machine Learning*, Deisenroth, Faisal, Ong (free)
 - 3Blue1Brown: Essence of Linear Algebra, Essence of Calculus, Neural Networks
 - Andrej Karpathy: Neural Networks: Zero to Hero
 - Gilbert Strang, MIT 18.06 Linear Algebra
