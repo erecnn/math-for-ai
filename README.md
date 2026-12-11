@@ -7,17 +7,17 @@ Her konu, onu kullanan somut bir uygulamaya bağlı; her uygulama da matematiği
 
 ## İlerleme
 
-| Adım | Konu | Somut görev | Durum |
-|---|---|---|---|
-| 00 | Ortam | NumPy ile matris çarpımı vs. elle yazılmış döngü | ⏳ |
-| 01 | Lineer cebir | SVD ile fotoğraf sıkıştırma | ⏳ |
-| 01 | Lineer cebir | MNIST üzerinde PCA, 2B görselleştirme | ⏳ |
-| 02 | Çok değişkenli kalkülüs | Sıfırdan otomatik türev motoru (micrograd), PyTorch ile karşılaştırma | ⏳ |
-| 03 | Olasılık ve istatistik | Lojistik regresyonu MLE'den türetip kodlamak | ⏳ |
-| 03 | Olasılık ve istatistik | Temperature ile örnekleme | ⏳ |
-| 04 | Optimizasyon | Kendi SGD ve Adam'ım ile MNIST eğitimi | ⏳ |
-| 05 | Bilgi teorisi | Karakter düzeyinde dil modeli + perplexity | ⏳ |
-| 06 | Bitirme | Sıfırdan küçük bir GPT | ⏳ |
+| Adım | Konu | Somut görev | Issue | Durum |
+|---|---|---|---|---|
+| 00 | Ortam | NumPy ile matris çarpımı vs. elle yazılmış döngü | [#1](https://github.com/erecnn/math-for-ai/issues/1) | ⏳ |
+| 01 | Lineer cebir | SVD ile fotoğraf sıkıştırma | [#2](https://github.com/erecnn/math-for-ai/issues/2) | ⏳ |
+| 01 | Lineer cebir | MNIST üzerinde PCA, 2B görselleştirme | [#3](https://github.com/erecnn/math-for-ai/issues/3) | ⏳ |
+| 02 | Çok değişkenli kalkülüs | Sıfırdan otomatik türev motoru (micrograd), PyTorch ile karşılaştırma | [#4](https://github.com/erecnn/math-for-ai/issues/4) | ⏳ |
+| 03 | Olasılık ve istatistik | Lojistik regresyonu MLE'den türetip kodlamak | [#5](https://github.com/erecnn/math-for-ai/issues/5) | ⏳ |
+| 03 | Olasılık ve istatistik | Temperature ile örnekleme | [#6](https://github.com/erecnn/math-for-ai/issues/6) | ⏳ |
+| 04 | Optimizasyon | Kendi SGD ve Adam'ım ile MNIST eğitimi | [#7](https://github.com/erecnn/math-for-ai/issues/7) | ⏳ |
+| 05 | Bilgi teorisi | Karakter düzeyinde dil modeli + perplexity | [#8](https://github.com/erecnn/math-for-ai/issues/8) | ⏳ |
+| 06 | Bitirme | Sıfırdan küçük bir GPT | [#9](https://github.com/erecnn/math-for-ai/issues/9) | ⏳ |
 
 Durum: ⏳ başlanmadı · 🚧 devam ediyor · ✅ tamamlandı
 
