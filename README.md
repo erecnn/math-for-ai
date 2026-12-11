@@ -29,6 +29,10 @@ Durum: ⏳ başlanmadı · 🚧 devam ediyor · ✅ tamamlandı
 4. Pull request açılır, incelenir, düzeltilir.
 5. Birleştirilir ve yukarıdaki tabloda ✅ olur.
 
+## Bu depoda yapay zekâ kullanımı
+
+Çözümlerin tamamını ben yazıyorum. Claude (Anthropic) matematiği doğrulayan testleri yazıyor, kodumu inceliyor ve depo iskeletini/README güncellemelerini yapıyor. Commit'lerde Claude'un ortak yazar (`Co-Authored-By`) olarak göründüğü yerler onun yaptığı işlerdir; çözüm commit'leri bana aittir.
+
 ## Klasör yapısı
 
 Her adım klasöründe:
